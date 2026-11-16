@@ -6,7 +6,7 @@
 // 실행: 터미널에서 node check.js
 // 확인: 출력이 주석의 예상과 전부 같습니다.
 // 커밋 메시지: p6: check (P7 에서 늘린 것은 p7: reasons 에 같이)
-import { isGoodDay, toDays, summarize } from "./logic.js";
+import { isGoodDay, toDays, summarize, reasons } from "./logic.js";
 
 const daily = {
     time: ["11-21", "11-22", "11-23", "11-24"],
